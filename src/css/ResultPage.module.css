@@ -1,0 +1,207 @@
+/* Reset and Global Styles(ResultPage) */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    --backgroundColor: #fafafa;
+    --emphaticColor1: #c2eae1;
+    --emphaticColor2: #f1c2d1;
+    --emphaticDarkColor1: #8affe6;
+    --emphaticDarkColor2: #ff96b7;
+    --emphaticGradient: linear-gradient(135deg, var(--emphaticColor1), var(--emphaticColor2));
+    --emphaticDarkGradient: linear-gradient(135deg, var(--emphaticDarkColor1), var(--emphaticDarkColor2));
+    --darkColor: #333333;
+    --darkColorWithOpacity: rgba(51, 51, 51, 0.1);
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.result-page-root {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--backgroundColor);
+    min-width: 900px;
+    min-height: 700px;
+}
+
+.result-page-container {
+    position: relative;
+    width: 60%;
+    height: 100%;
+    max-width: 1200px;
+}
+
+/* Header Styles */
+
+.result-page-container > header {
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-image {
+    width: auto;
+    height: 60%;
+    position: relative;
+}
+
+.logo-image img {
+    width: auto;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0px 0px 10px var(--darkColorWithOpacity));
+    cursor: pointer;
+}
+
+.logo-image img:hover {
+    animation: logoHoverAnimation 0.6s ease-in-out;
+    transform: scale(1.1, 1.1);
+}
+
+@keyframes logoHoverAnimation {
+    0% {
+        transform: scale(1.1, 1.1) rotate(0deg);
+    }
+    100% {
+        transform: scale(1.1, 1.1) rotate(360deg);
+    }
+}
+
+.design-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--darkColor);
+    margin-right: 20px;
+    width: 30%;
+    height: 100%;
+}
+
+.design-bar {
+    margin-top: 5px;
+    width: 100%;
+    height: 10%;
+    background-image: var(--emphaticDarkGradient);
+    border: 1px solid transparent;
+    border-radius: 1000px;
+    box-shadow: 0px 0px 2px var(--darkColor);
+}
+
+/* Main Content Styles */
+
+.content-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/11;
+    display: flex;
+}
+
+.result-page-container main {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.result-output-container {
+    width: 100%;
+    aspect-ratio: 160/81;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.output-section {
+    position: relative;
+    width: 48%;
+    height: 100%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px var(--darkColorWithOpacity);
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.output-title {
+    position: absolute;
+    top: 5%;
+    font-size: 1.5vw;
+    color: var(--darkColor);
+    font-weight: bold;
+}
+
+.output {
+    position: relative;
+    font-size: 2vw;
+    color: var(--darkColor);
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.outputOfPersonal {
+    margin-bottom: 20px;
+}
+
+.pal-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pal-box {
+    display: flex;
+    width: auto;
+    height: auto;
+    width: 40%;
+    margin-bottom: 10px;
+}
+
+.pal-color {
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 10px;
+    border: 1px solid var(--darkColor);
+    background-color: var(--color);
+    margin-right: 10px;
+}
+
+.restart-button {
+    position: absolute;
+    bottom: 10%;
+    padding: 15px calc(10%);
+    font-size: 1.1vw;
+    font-weight: bold;
+    color: white;
+    background-image: var(--emphaticDarkGradient);
+    border: none;
+    border-radius: 100px;
+    box-shadow: 0px 0px 10px var(--darkColorWithOpacity);
+    cursor: pointer;
+}
+
+.restart-button:hover {
+    transform: scale(1.1, 1.1);
+    box-shadow: 0px 0px 20px var(--darkColorWithOpacity);
+}
